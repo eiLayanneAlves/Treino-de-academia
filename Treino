@@ -1,0 +1,113 @@
+<?php
+$treino = [
+    "Segunda - Peito e Tríceps" => [
+        "Supino reto - 4x10",
+        "Supino inclinado - 3x12",
+        "Crucifixo - 3x12",
+        "Tríceps corda - 3x12",
+        "Mergulho no banco - 3x10"
+    ],
+    "Terça - Costas e Bíceps" => [
+        "Puxada na frente - 4x10",
+        "Remada curvada - 3x12",
+        "Remada baixa - 3x12",
+        "Rosca direta - 3x10",
+        "Rosca alternada - 3x12"
+    ],
+    "Quarta - Pernas" => [
+        "Agachamento - 4x10",
+        "Leg press - 3x12",
+        "Cadeira extensora - 3x12",
+        "Mesa flexora - 3x12",
+        "Panturrilha em pé - 4x15"
+    ],
+    "Quinta - Ombro e Abdômen" => [
+        "Desenvolvimento com halteres - 4x10",
+        "Elevação lateral - 3x12",
+        "Elevação frontal - 3x12",
+        "Prancha - 3x30s",
+        "Abdominal infra - 3x15"
+    ],
+    "Sexta - Treino completo leve" => [
+        "Esteira - 15 minutos",
+        "Agachamento livre - 3x12",
+        "Flexão de braço - 3x10",
+        "Abdominal - 3x15"
+    ]
+];
+?>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Treino de Academia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: #ffffff10;
+            backdrop-filter: blur(8px);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.02);
+        }
+        h2 {
+            color: #00d4ff;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            padding: 6px 0;
+            border-bottom: 1px solid #ffffff20;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏋️ Treino de Academia</h1>
+
+        <?php foreach ($treino as $dia => $exercicios): ?>
+            <div class="card">
+                <h2><?php echo $dia; ?></h2>
+                <ul>
+                    <?php foreach ($exercicios as $exercicio): ?>
+                        <li><?php echo $exercicio; ?></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endforeach; ?>
+
+        <footer>
+            Desenvolvido em PHP
+        </footer>
+    </div>
+</body>
+</html>
